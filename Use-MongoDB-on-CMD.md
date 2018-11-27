@@ -128,3 +128,5 @@
                    collation: <document>
                 }
           )
+
+  + Xóa
