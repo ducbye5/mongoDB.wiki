@@ -129,4 +129,14 @@
                 }
           )
 
-  + Xóa
+  + Xóa : Query là điều kiện xóa.justOne:true thì chỉ xóa 1 bản ghi, justOne: false xóa các bản ghi thỏa mãn điều kiện.
+
+       db.collectionName.remove(
+         query,
+         {
+           justOne: <boolean>,
+           writeConcern: <document>,
+           collation: <document>
+         }
+      )
+
